@@ -1,0 +1,28 @@
+body{
+    background-image: url(LIL-PEEP-x-MONTREALITY-screenshot-billboard-1548.webp);
+    background-size: 102%;
+    text-align: center;
+}
+a p {
+    background-color: rgb(5, 57, 179);
+    width: 20%;
+    padding: 15xp 0;
+    text-align: center;
+    color:aliceblue;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 1s all;
+    cursor: pointer;
+    margin: 15px auto;
+}
+
+
+a p:hover{
+    background-color: rgb(232, 0, 89);
+    transform: scale(1.2);
+
+}
+body{
+    text-align:center;
+}
+    
